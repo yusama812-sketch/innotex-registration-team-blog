@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Muhammad Ummad Yaseen – INNOTEX Team Registration Portal</title>
+<meta name="description" content="Muhammad Ummad Yaseen shares how he built a secure team registration portal for INNOTEX Society, UET, with Firebase and Netlify for his class CR.">
+<meta name="author" content="Muhammad Ummad Yaseen">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#4b2fd0">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="canonical" href="https://YOUR-INNOTEX-BLOG.netlify.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="INNOTEX Portal Blog">
+<meta property="og:title" content="How I Built the INNOTEX Society Team Registration Portal for Our Class">
+<meta property="og:description" content="Muhammad Ummad Yaseen shares how he built a secure team registration portal for INNOTEX Society, UET, with Firebase and Netlify for his class CR.">
+<meta property="og:url" content="https://YOUR-INNOTEX-BLOG.netlify.app/">
+<meta property="og:image" content="https://YOUR-INNOTEX-BLOG.netlify.app/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="INNOTEX Society Team Registration Portal shown on a laptop and a phone">
+<meta property="article:author" content="https://www.facebook.com/profile.php?id=61582341136617">
+<meta property="article:published_time" content="2026-12-05T00:00:00+05:00">
+<meta property="article:modified_time" content="2026-12-05T00:00:00+05:00">
+<meta property="article:section" content="Web development">
+<meta property="article:tag" content="INNOTEX Society">
+<meta property="article:tag" content="Firebase">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How I Built the INNOTEX Society Team Registration Portal for Our Class">
+<meta name="twitter:description" content="Muhammad Ummad Yaseen shares how he built a secure team registration portal for INNOTEX Society, UET, with Firebase and Netlify for his class CR.">
+<meta name="twitter:image" content="https://YOUR-INNOTEX-BLOG.netlify.app/og.jpg">
+<meta name="twitter:image:alt" content="INNOTEX Society Team Registration Portal shown on a laptop and a phone">
+<link rel="preload" as="image" href="01-innotex-portal-poster.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="sora-latin-800-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="source-serif-4-latin-400-normal.woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#person","name":"Muhammad Ummad Yaseen","alternateName":["Ummad Yaseen"],"url":"https://ummad-portfolio.netlify.app/","description":"Student at UET Faisalabad who builds free web tools such as GPA Calculator, Math Editor and the INNOTEX Team Registration Portal.","affiliation":{"@type":"CollegeOrUniversity","name":"UET Faisalabad"},"knowsAbout":["Firebase","Firestore","JavaScript","Web development","GPA Calculator","Math Editor"],"sameAs":["https://ummad-portfolio.netlify.app/","https://github.com/muhammadummad43-droid","https://www.linkedin.com/in/muhammad-ummad-yaseen-7259853b2/","https://www.instagram.com/innocent_ummad/","https://www.facebook.com/profile.php?id=61582341136617","https://www.threads.com/@innocent_ummad","https://pin.it/JXhpyeHVW","https://blog-math-editor.netlify.app/"]},{"@type":"WebSite","@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#website","url":"https://YOUR-INNOTEX-BLOG.netlify.app/","name":"INNOTEX Portal Blog","description":"The story behind the INNOTEX Society team registration portal, by Muhammad Ummad Yaseen.","inLanguage":"en","publisher":{"@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#person"}},{"@type":"BlogPosting","@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://YOUR-INNOTEX-BLOG.netlify.app/"},"headline":"How I Built the INNOTEX Society Team Registration Portal for Our Class","description":"Muhammad Ummad Yaseen shares how he built a secure team registration portal for INNOTEX Society, UET, with Firebase and Netlify for his class CR.","image":{"@type":"ImageObject","url":"https://YOUR-INNOTEX-BLOG.netlify.app/og.jpg","width":1200,"height":630},"datePublished":"2026-12-05","dateModified":"2026-12-05","author":{"@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#person"},"publisher":{"@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#person"},"isPartOf":{"@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#website"},"inLanguage":"en","about":{"@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#app"},"mentions":{"@type":"Organization","name":"INNOTEX Society, Department of Textile, UET"},"keywords":"Muhammad Ummad Yaseen, INNOTEX Society, team registration portal, Firebase registration form, UET Textile"},{"@type":"SoftwareApplication","@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#app","name":"INNOTEX Team Registration Portal","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","url":"https://ummad-portfolio.netlify.app/projects/j5KsVLqC4VXl5US15K8T","description":"A web-based team selection platform for INNOTEX Society with Firebase authentication and database integration.","author":{"@id":"https://YOUR-INNOTEX-BLOG.netlify.app/#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+<style>
+@font-face{font-family:"Sora";font-style:normal;font-weight:700;font-display:swap;src:url(sora-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Sora";font-style:normal;font-weight:800;font-display:swap;src:url(sora-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400;font-display:swap;src:url(source-serif-4-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:600;font-display:swap;src:url(source-serif-4-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url(source-sans-3-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url(source-sans-3-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:700;font-display:swap;src:url(source-sans-3-latin-700-normal.woff2) format("woff2")}
+
+:root{--navy:#2e1b96;--blue:#4b2fd0;--tint:#efeaff;--ink:#1c1b2e;--muted:#5d5a78;--line:#ddd8f3;--orange:#ff7a1a;--bg:#fff;
+--head:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif;--ui:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.75 var(--body);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.skip{position:absolute;left:-999px;padding:8px 12px}.skip:focus{left:8px;top:8px;background:#fff;z-index:9}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.bar{max-width:1040px;margin:auto;padding:10px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-family:var(--ui)}
+header .bar{padding-top:max(10px,env(safe-area-inset-top))}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;font:800 1.1rem var(--head);color:var(--navy);text-decoration:none;margin-right:auto}
+.logo{width:34px;height:34px;border-radius:8px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font:800 .8rem/1 var(--head)}
+nav{display:flex;gap:10px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 8px;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}
+nav a[aria-current]{color:var(--navy);border-color:var(--blue)}
+main{max-width:760px;margin:auto;padding:28px 20px 56px}
+.tag{display:inline-block;background:var(--blue);color:#fff;font:600 .85rem var(--ui);padding:3px 12px;border-radius:99px}
+h1{font:800 clamp(1.7rem,6vw,2.6rem)/1.22 var(--head);color:var(--navy);margin:14px 0;letter-spacing:-.01em;overflow-wrap:break-word}
+.meta{font:600 .95rem var(--ui);color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 22px}
+.meta a{display:inline-block;padding:11px 4px;margin:-11px -4px;color:inherit}
+figure{margin:26px 0}
+figure img{display:block;width:100%;height:auto;border-radius:8px}
+figure img.shot{border:1px solid var(--line)}
+figcaption{font:.9rem/1.5 var(--ui);color:var(--muted);margin-top:8px}
+h2{font:700 clamp(1.25rem,4.4vw,1.6rem)/1.3 var(--head);color:var(--navy);margin:44px 0 12px;padding-left:14px;border-left:5px solid var(--orange);overflow-wrap:break-word}
+p{margin:0 0 1.1em}
+.ticks,.dots{padding:0;margin:0 0 1.2em;list-style:none}
+.ticks li,.dots li{position:relative;padding-left:32px;margin:.45em 0}
+.ticks li:before{content:"\2713";position:absolute;left:0;top:.2em;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font:700 .8rem/22px var(--ui);text-align:center}
+.dots li:before{content:"";position:absolute;left:8px;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+code{font:.88em ui-monospace,Menlo,Consolas,monospace;background:#f1edff;padding:.1em .35em;border-radius:4px;overflow-wrap:anywhere}
+.tbl{overflow-x:auto;margin:18px 0}
+.tbl table{border-collapse:collapse;width:100%;min-width:300px;font:600 .95rem var(--ui)}
+.tbl th,.tbl td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+.tbl th{background:var(--tint);color:var(--navy)}
+.pair{display:flex;gap:14px;justify-content:center}
+.pair img{width:calc(50% - 7px);max-width:250px}
+.flow{display:block;width:100%;max-width:440px;height:auto;margin:auto}
+.flow .box{fill:var(--tint);stroke:var(--blue);stroke-width:1.5}
+.flow .box.hot{fill:var(--blue)}
+.flow .t1{font:700 17px var(--ui);fill:var(--navy)}.flow .t2{font:600 14px var(--ui);fill:var(--muted)}
+.flow .t1.w{fill:#fff}.flow .t2.w{fill:#e3dcff}
+.flow .arr{stroke:var(--blue);stroke-width:2.5;fill:none}.flow .ah{fill:var(--blue)}
+.cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--tint);border-radius:10px;padding:22px;margin-top:40px;font-family:var(--ui)}
+.cta strong{display:block;font:700 1.15rem var(--head);color:var(--navy);margin-bottom:4px}
+.cta span{color:var(--muted)}
+.btn{background:var(--navy);color:#fff;text-decoration:none;font:700 1rem var(--ui);padding:13px 24px;border-radius:8px;min-height:48px;display:inline-flex;align-items:center}
+.btn:hover{background:var(--blue)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.alt:hover{background:var(--tint)}
+.about{background:#f7f5ff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);scroll-margin-top:70px}
+.about-in{max-width:1040px;margin:auto;padding:56px 20px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{font:700 .85rem var(--ui);letter-spacing:.16em;text-transform:uppercase;color:#111;margin:0 0 14px}
+.about h2{border:0;padding:0;margin:0 0 14px;font-size:clamp(1.5rem,5vw,2.1rem)}
+.about p{color:#45425e;margin:0 0 .9em}
+.about .sig{font:600 .95rem/1.9 var(--ui);color:var(--muted);margin:0}
+.about .sig strong,.copy strong{color:#111}
+.about .sig a{display:inline-block;padding:11px 4px;margin:-11px -4px}
+.try{background:var(--navy);color:#fff;border-radius:12px;padding:28px;font-family:var(--ui)}
+.try strong{display:block;font:700 1.3rem/1.3 var(--head);margin-bottom:8px}
+.try span{display:block;color:#d9d0ff;margin-bottom:20px;line-height:1.5}
+.try .btn{background:#fff;color:var(--navy)}.try .btn:hover{background:var(--tint)}
+.site-foot{background:#eeebfa;font-family:var(--ui);color:#55526e;padding-bottom:env(safe-area-inset-bottom)}
+.foot-cols{max-width:520px;margin:auto;padding:48px 20px 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.site-foot h3{font:700 .8rem var(--ui);letter-spacing:.16em;text-transform:uppercase;color:#111;margin:0 0 14px}
+.site-foot ul{list-style:none;margin:0;padding:0}
+.site-foot li a{display:inline-flex;align-items:center;min-height:44px;color:#55526e;text-decoration:none;font-size:.95rem;padding:4px 0}
+.site-foot li a:hover{color:#111;text-decoration:underline}
+.social{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:30px 0 22px}
+.social a{width:44px;height:44px;display:grid;place-items:center;color:#45425e}.social a:hover{color:#000}
+.social svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.copy{text-align:center;font-size:.85rem;padding:0 20px 34px;margin:0}
+@media(max-width:760px){.about-in{grid-template-columns:1fr;gap:28px;padding:40px 16px}.try .btn{width:100%;justify-content:center}.foot-cols{padding:36px 24px 4px}}
+@media(max-width:640px){header{position:static}body{font-size:1.06rem}.bar{gap:4px 16px;padding:8px 16px}nav{gap:10px;width:100%;order:3;overflow-x:auto}main{padding:20px 16px 44px}.cta .btn,.btns .btn{width:100%;justify-content:center}}
+@media(max-width:380px){body{font-size:1rem}.try{padding:22px 18px}h1{letter-spacing:0}.cta{padding:18px}}
+@media(max-width:340px){.bar{padding-left:12px;padding-right:12px}main{padding-left:12px;padding-right:12px}.foot-cols{grid-template-columns:minmax(0,1fr);padding:32px 16px 4px}.about-in{padding-left:12px;padding-right:12px}.pair{gap:8px}.pair img{width:calc(50% - 4px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#post">Skip to article</a>
+<header><div class="bar">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">IX</span>INNOTEX Portal Blog</a>
+<nav aria-label="Main"><a href="./" aria-current="page">Blog</a><a href="#about">About</a><a href="https://tubular-tulumba-2788e1.netlify.app/" target="_blank" rel="noopener">Portal</a></nav>
+</div></header>
+
+<main id="post"><article>
+<span class="tag">Project story</span>
+<h1>How I Built the INNOTEX Society Team Registration Portal for Our Class</h1>
+<p class="meta"><span>By <a rel="author" href="https://ummad-portfolio.netlify.app/"><strong>Muhammad Ummad Yaseen</strong></a></span><time datetime="2026-12-05">Dec 5, 2026</time><span>6 min read</span></p>
+
+<figure><img src="01-innotex-portal-poster.webp" width="960" height="639" alt="INNOTEX Society Team Registration Portal poster showing the portal on a laptop and a phone" fetchpriority="high" decoding="async"><figcaption>The INNOTEX Society Team Registration Portal, built with HTML, CSS, JavaScript, Firebase and Netlify.</figcaption></figure>
+
+<p>My name is <strong>Muhammad Ummad Yaseen</strong>, and I study at UET. One day our class representative (CR) got a message: INNOTEX Society, the society of the Department of Textile, wanted every student in our class to choose the team they would like to join. The CR had to collect those choices and send them back.</p>
+<p>I offered to take care of it. Instead of running a messy group chat, I built a small web portal. Students used it, I collected the data, and I handed it over to the CR as a clean report.</p>
+
+<h2>Why a Group Chat Is a Bad Way to Collect Data</h2>
+<p>Collecting choices by message sounds easy until you try it. Students reply in different formats, some forget to reply, names are spelled in different ways, and the CR has to copy everything by hand into a list. One mistake and a student ends up in the wrong team.</p>
+<p>I wanted something simpler for everyone: students should only need a phone, a name and one tap. The CR should not have to retype anything.</p>
+
+<h2>What I Built</h2>
+<p>The portal has one job. A student taps one of the eight teams (Decor, Graphics, Video Editing &amp; Photography, Public Relations, Social Welfare, Documentation &amp; Magazines, Event Management and E-Media), types their name, and presses Submit. The tapped team is also selected in a dropdown, so it works on any device.</p>
+<figure><img class="shot" src="02-portal-desktop.webp" width="1100" height="828" alt="INNOTEX team registration portal on a desktop screen with team buttons and a details form" loading="lazy" decoding="async"><figcaption>The student view on a laptop. The screenshots in this post use sample data, not real students.</figcaption></figure>
+
+<h2>How It Works</h2>
+<p>There is no custom server. The page runs in the browser and talks to Firebase. The diagram shows the path one registration takes.</p>
+<figure><svg class="flow" viewBox="0 0 420 508" role="img" aria-labelledby="flow-t flow-d"><title id="flow-t">How a registration travels through the portal</title><desc id="flow-d">A student picks a team and enters a name in the browser form. Firestore security rules accept one valid entry per name. The admin signs in to a dashboard to search, filter or delete entries, then exports a PDF report for the class representative.</desc><rect class="box" x="30" y="10" width="360" height="68" rx="12"/><text class="t1" x="210" y="38" text-anchor="middle">1. Student</text><text class="t2" x="210" y="60" text-anchor="middle">Taps a team and types a name</text><line class="arr" x1="210" y1="80" x2="210" y2="106"/><path class="ah" d="M202 104 L218 104 L210 114 Z"/><rect class="box" x="30" y="114" width="360" height="68" rx="12"/><text class="t1" x="210" y="142" text-anchor="middle">2. Browser form</text><text class="t2" x="210" y="164" text-anchor="middle">Checks the name and the team</text><line class="arr" x1="210" y1="184" x2="210" y2="210"/><path class="ah" d="M202 208 L218 208 L210 218 Z"/><rect class="box hot" x="30" y="218" width="360" height="68" rx="12"/><text class="t1 w" x="210" y="246" text-anchor="middle">3. Firestore + security rules</text><text class="t2 w" x="210" y="268" text-anchor="middle">Accepts one valid entry per name</text><line class="arr" x1="210" y1="288" x2="210" y2="314"/><path class="ah" d="M202 312 L218 312 L210 322 Z"/><rect class="box" x="30" y="322" width="360" height="68" rx="12"/><text class="t1" x="210" y="350" text-anchor="middle">4. Admin dashboard</text><text class="t2" x="210" y="372" text-anchor="middle">Admin-only login, search, filter, delete</text><line class="arr" x1="210" y1="392" x2="210" y2="418"/><path class="ah" d="M202 416 L218 416 L210 426 Z"/><rect class="box" x="30" y="426" width="360" height="68" rx="12"/><text class="t1" x="210" y="454" text-anchor="middle">5. PDF report</text><text class="t2" x="210" y="476" text-anchor="middle">Handed over to the CR</text></svg><figcaption>From a student's tap to a PDF in the CR's hands.</figcaption></figure>
+
+<h2>Keeping It Safe and Clean</h2>
+<p>A form that anyone can open must never trust what it receives. So the checks live on the server side, in Firestore security rules, and not only in the page. The page can be edited by anyone with browser tools, but the rules cannot.</p>
+<ul class="ticks">
+<li>A student can only create an entry. Nobody can edit an existing one.</li>
+<li>The rules accept only a name of 2 to 60 characters and a team from the fixed list of eight.</li>
+<li>Each entry uses the student's name as its ID, so a second submission with the same name is rejected by the server. This also stops double taps.</li>
+<li>A hidden honeypot field catches simple bots.</li>
+<li>Requests time out after 15 seconds with a clear message instead of freezing.</li>
+<li>Only the admin can sign in, through Firebase Authentication. No password is written in the code.</li>
+<li>The portal stores only a name, a team and a time. It asks for no phone number and no email.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>Who</th><th>What they can do</th></tr></thead><tbody>
+<tr><td>Any student</td><td>Create one entry</td></tr>
+<tr><td>Admin (signed in)</td><td>Read the list, delete an entry</td></tr>
+<tr><td>Anyone</td><td>Edit an entry: not allowed</td></tr>
+</tbody></table></div>
+<p>One honest limit: the duplicate check works on the name after extra spaces and capital letters are cleaned up. If the same student types a different spelling, it counts as a different entry. That is why the admin can delete an entry and let the student submit again.</p>
+
+<h2>Built for Phones First</h2>
+<p>Most students opened the link from their phones, so the team buttons are large, the form has only two fields, and mistakes are explained in plain words next to the field.</p>
+
+<figure><div class="pair"><img class="shot" src="03-portal-mobile.webp" width="520" height="1125" alt="INNOTEX portal on a phone showing the eight team buttons" loading="lazy" decoding="async"><img class="shot" src="04-portal-validation.webp" width="520" height="1125" alt="INNOTEX portal on a phone showing error messages for an empty name and team" loading="lazy" decoding="async"></div><figcaption>Team buttons on a phone, and the messages shown when a field is missing.</figcaption></figure>
+
+<h2>The Admin Dashboard and the PDF</h2>
+<p>After a login that only I could use, the admin sees the total number of responses, a count for each team, a search box, a team filter and a table. A wrong entry can be deleted.</p>
+<figure><img class="shot" src="05-admin-dashboard.webp" width="1100" height="858" alt="Admin dashboard listing responses with a count for each team and a search box" loading="lazy" decoding="async"><figcaption>The admin dashboard, shown here with 18 sample entries.</figcaption></figure>
+<p>The CR did not need to open a database, so I added an Export PDF button. It creates an A4 report in the browser with the INNOTEX logo, a summary for each team, and the full list grouped by team and sorted by name. That file is what I gave to the CR.</p>
+<figure><img class="shot" src="06-pdf-report.webp" width="620" height="877" alt="A4 PDF report with the INNOTEX logo, a team summary table and a list of sample students" loading="lazy" decoding="async"><figcaption>The exported PDF, again with sample data.</figcaption></figure>
+
+<h2>The Tools I Used</h2>
+<ul class="dots">
+<li>HTML, CSS and plain JavaScript, with no framework</li>
+<li>Firebase Authentication for the admin login</li>
+<li>Cloud Firestore for the data, protected by security rules</li>
+<li>jsPDF and AutoTable for the PDF report</li>
+<li>Netlify to host it, so the CR could share one link</li>
+</ul>
+
+<h2>What This Project Taught Me</h2>
+<ul class="dots">
+<li>Write the security rules first. The screen is the easy part.</li>
+<li>Ask for as little data as possible. Two fields were enough.</li>
+<li>Plan for duplicates, bad input and slow internet before the first student opens the link.</li>
+<li>Give the person who needs the data a finished file, not a login.</li>
+</ul>
+<p>If you want to see my other student projects, read about my <a href="https://uetgpacalculator.netlify.app/" rel="noopener">GPA Calculator</a> or my equation editor in <a href="https://blog-math-editor.netlify.app/" rel="noopener">My Journey with Math Editor</a>.</p>
+
+<div class="cta"><p style="margin:0"><strong>See the project</strong><span>Read the project page or open the portal.</span></p><div class="btns"><a class="btn" href="https://ummad-portfolio.netlify.app/projects/j5KsVLqC4VXl5US15K8T" target="_blank" rel="noopener">Project page</a><a class="btn alt" href="https://tubular-tulumba-2788e1.netlify.app/" target="_blank" rel="noopener">Open the portal</a></div></div>
+</article></main>
+
+<section class="about" id="about" aria-labelledby="about-h">
+<div class="about-in">
+<div>
+<p class="eyebrow">Built by a student, for students</p>
+<h2 id="about-h">About <strong>Muhammad Ummad Yaseen</strong></h2>
+<p>I'm <strong>Muhammad Ummad Yaseen</strong>, a student at UET Faisalabad. I build small web tools for problems I run into at university, from a GPA calculator to this team registration portal.</p>
+<p>I designed and built the INNOTEX Team Registration Portal myself, and I wrote this post to share how it works.</p>
+<p class="sig"><strong>Muhammad Ummad Yaseen</strong> · UET Faisalabad<br><a href="https://ummad-portfolio.netlify.app/" rel="me noopener" target="_blank">Portfolio</a> · <a href="https://github.com/muhammadummad43-droid" rel="me noopener" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/muhammad-ummad-yaseen-7259853b2/" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://www.instagram.com/innocent_ummad/" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61582341136617" rel="me noopener" target="_blank">Facebook</a> · <a href="https://www.threads.com/@innocent_ummad" rel="me noopener" target="_blank">Threads</a> · <a href="https://pin.it/JXhpyeHVW" rel="me noopener" target="_blank">Pinterest</a></p>
+</div>
+<div class="try"><strong>See the full project</strong><span>Screens, tools and the story behind the INNOTEX portal.</span><a class="btn" href="https://ummad-portfolio.netlify.app/projects/j5KsVLqC4VXl5US15K8T" target="_blank" rel="noopener">Open project page →</a></div>
+</div>
+</section>
+
+<footer class="site-foot">
+<div class="foot-cols">
+<div><h3>INNOTEX Portal</h3><ul><li><a href="https://tubular-tulumba-2788e1.netlify.app/" target="_blank" rel="noopener">Open the Portal</a></li><li><a href="https://ummad-portfolio.netlify.app/projects/j5KsVLqC4VXl5US15K8T" target="_blank" rel="noopener">Project Page</a></li><li><a href="https://ummad-portfolio.netlify.app/" target="_blank" rel="noopener">Portfolio</a></li></ul></div>
+<div><h3>Information</h3><ul><li><a href="#about">About Us</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+</div>
+<div class="social">
+<a href="https://www.facebook.com/profile.php?id=61582341136617" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+<a href="https://www.instagram.com/innocent_ummad/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><path d="M17.5 6.5h.01"/></svg></a>
+<a href="https://www.threads.com/@innocent_ummad" target="_blank" rel="noopener noreferrer" aria-label="Threads"><svg viewBox="0 0 24 24"><path d="M17.5 8.5C16.7 5.6 14.7 4 12 4 8.6 4 6.5 6.7 6.5 12s2.100 8 5.500 8c3 0 4.800-1.700 4.800-3.800 0-2.200-2-3.200-4.300-3.200-1.900 0-3 .8-3 2s1.100 1.800 2.200 1.800c1.800 0 2.800-1.200 2.800-4.200v-.9"/></svg></a>
+<a href="https://www.linkedin.com/in/muhammad-ummad-yaseen-7259853b2/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+<a href="https://github.com/muhammadummad43-droid" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.500-5-2.500-7-3m14 6v-3.900a3.400 3.400 0 0 0-.9-2.600c3.100-.4 6.400-1.500 6.400-7A5.400 5.400 0 0 0 20 4.800 5.100 5.100 0 0 0 19.900 1S18.700.7 16 2.500a13.400 13.400 0 0 0-7 0C6.300.7 5.100 1 5.100 1A5.100 5.100 0 0 0 5 4.800a5.400 5.400 0 0 0-1.500 3.800c0 5.400 3.300 6.600 6.400 7A3.400 3.400 0 0 0 9 18.100V22"/></svg></a>
+<a href="https://pin.it/JXhpyeHVW" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10.500 20l1.500-6.500M9.500 13c-1.500-3 .5-6 3.200-6 2.200 0 3.300 1.500 3.300 3.200 0 2.400-1.300 4-3 4-1.200 0-2-.9-1.700-2"/></svg></a>
+</div>
+<p class="copy">© 2026 INNOTEX Portal Blog — built by <strong>Muhammad Ummad Yaseen</strong></p>
+</footer>
+</body>
+</html>
